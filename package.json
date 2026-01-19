@@ -1,0 +1,17 @@
+{
+  "name": "hello-typescript",
+  "version": "1.0.0",
+  "description": "TypeScript test project with intentional defects for Coverity testing",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["coverity", "security", "testing"],
+  "author": "jonpark",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
